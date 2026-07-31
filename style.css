@@ -1,0 +1,8 @@
+.display{
+    width: 200px;
+    height: 40px;
+    border: 1px solid black;
+    margin-bottom: 10px;
+    text-align: left;
+    font-size: 30px;
+}
